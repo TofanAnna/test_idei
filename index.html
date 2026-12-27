@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Генератор идей постов для психолога</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <p class="eyebrow">Контент для практики</p>
+      <h1>Генератор идей постов для психолога</h1>
+      <p class="lead">Выберите формат — и получите готовые темы, которые можно сразу публиковать.</p>
+    </header>
+
+    <main>
+      <section class="options" aria-label="Список форматов контента">
+        <h2 class="section-title">Что сгенерировать</h2>
+        <ul class="option-list">
+          <li>
+            <button class="option-card" type="button" data-type="posts">
+              <span class="option-index">01</span>
+              <span class="option-body">
+                <strong>3 идеи для поста</strong>
+                <span>Тексты для ленты: польза, узнавание, мягкий призыв к диалогу</span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="option-card" type="button" data-type="stories">
+              <span class="option-index">02</span>
+              <span class="option-body">
+                <strong>3 идеи для сторис</strong>
+                <span>Короткие форматы: вопросы, опросы, мини-практики на день</span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="option-card" type="button" data-type="reels">
+              <span class="option-index">03</span>
+              <span class="option-body">
+                <strong>3 темы рилс</strong>
+                <span>Короткие видео с понятным хуком и одной ясной мыслью</span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="option-card" type="button" data-type="week">
+              <span class="option-index">04</span>
+              <span class="option-body">
+                <strong>Контент-план на неделю</strong>
+                <span>Семь дней публикаций: посты, сторис и рилс в одном ритме</span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="option-card" type="button" data-type="month">
+              <span class="option-index">05</span>
+              <span class="option-body">
+                <strong>Контент-план на месяц</strong>
+                <span>Четыре недели тем: от знакомства с подписчиками до записи на консультацию</span>
+              </span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <section class="result" id="result" hidden>
+        <div class="result-head">
+          <h2 id="result-title">Результат</h2>
+          <button class="ghost-btn" type="button" id="regenerate">Сгенерировать ещё раз</button>
+        </div>
+        <div id="result-content" class="result-content"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
