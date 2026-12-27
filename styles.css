@@ -1,13 +1,13 @@
 :root {
-  --bg: #f4efe8;
-  --bg-deep: #ebe3d8;
-  --ink: #2c2825;
-  --muted: #6d645c;
-  --card: #fffaf4;
-  --line: #e2d6c8;
-  --accent: #3f6f62;
-  --accent-soft: #dce8e3;
-  --shadow: 0 18px 40px rgba(62, 48, 36, 0.08);
+  --bg: #d8f3ea;
+  --bg-deep: #c4eadc;
+  --ink: #1d3330;
+  --muted: #4d6d66;
+  --card: #f4fffb;
+  --line: #b5e0d1;
+  --accent: #1f9d84;
+  --accent-soft: #b8eadb;
+  --shadow: 0 18px 40px rgba(31, 122, 104, 0.1);
   --radius: 22px;
 }
 
@@ -25,8 +25,8 @@ body {
   font-family: Manrope, sans-serif;
   color: var(--ink);
   background:
-    radial-gradient(circle at top left, #f8f1e6 0, transparent 42%),
-    radial-gradient(circle at 90% 10%, #e4efe9 0, transparent 36%),
+    radial-gradient(circle at top left, #e9fbf4 0, transparent 42%),
+    radial-gradient(circle at 90% 10%, #c8f0e2 0, transparent 36%),
     var(--bg);
 }
 
@@ -104,14 +104,14 @@ h1 {
 .option-card:hover,
 .option-card:focus-visible {
   transform: translateY(-2px);
-  border-color: #b7cfc6;
-  background: #fff;
+  border-color: #7dceb8;
+  background: #ffffff;
   outline: none;
 }
 
 .option-card.is-active {
   border-color: var(--accent);
-  background: #f7fbf9;
+  background: #e8faf3;
 }
 
 .option-index {
